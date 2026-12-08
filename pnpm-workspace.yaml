@@ -2,3 +2,11 @@ allowBuilds:
   better-sqlite3: true
   esbuild: false
   workerd: true
+minimumReleaseAgeExclude:
+  - '@emdash-cms/admin@1.7.1'
+  - '@emdash-cms/auth@1.7.1'
+  - '@emdash-cms/blocks@1.7.1'
+  - '@emdash-cms/cloudflare@1.7.1'
+  - '@emdash-cms/gutenberg-to-portable-text@1.7.1'
+  - '@emdash-cms/registry-verification@0.4.1'
+  - emdash@1.7.1
